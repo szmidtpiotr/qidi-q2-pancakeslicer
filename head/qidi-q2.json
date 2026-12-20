@@ -1,0 +1,19 @@
+{
+  "schema": "orca.head_envelope.v1",
+  "id": "qidi-q2",
+  "name": "QIDI Q2 stock toolhead",
+  "provenance": "Caliper measurements of a stock Q2 (approximate) plus hotend dimensions from qidi-community/q2-cad. Shroud lowered and widened for safety. -Y = front. Not calibrated.",
+  "calibrated": false,
+  "nozzle": {"tip_flat_radius": 0.75, "allowance_radius": 3.0, "allowance_height": 1.0},
+  "margin": 0.3,
+  "lateral_margin": 0.3,
+  "boxes": [
+    {"name": "nozzle_0", "min": [-0.75, -0.75, 0], "max": [0.75, 0.75, 0.5], "nozzle": true},
+    {"name": "nozzle_1", "min": [-1.1, -1.1, 0.5], "max": [1.1, 1.1, 1], "nozzle": true},
+    {"name": "nozzle_2", "min": [-1.8, -1.8, 1], "max": [1.8, 1.8, 1.5], "nozzle": true},
+    {"name": "nozzle_3", "min": [-2.8, -2.8, 1.5], "max": [2.8, 2.8, 60], "nozzle": true},
+    {"name": "hotend", "min": [-8.5, -8.5, 2.0], "max": [8.5, 8.5, 60]},
+    {"name": "lower_shroud", "min": [-28.5, -19, 3.5], "max": [28.5, 74, 120]},
+    {"name": "x_gantry", "min": [0, -19, 42.0], "max": [0, 74, 120], "infinite_x": true}
+  ]
+}
